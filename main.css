@@ -1,0 +1,31 @@
+body {
+    background-color: white;
+}
+ul,ol,li {
+    list-style: none;
+}
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo {
+}
+.logo__img {
+}
+.menu {
+}
+.menu__list {
+    display: flex;
+    gap: 30px;
+}
+.menu__item {
+}
+.anchor-link {
+}
+.button-wrapper {
+}
+.search {
+}
+.language {
+}
