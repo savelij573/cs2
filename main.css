@@ -1,5 +1,5 @@
 body {
-    background-color: white;
+    background-color: #0B0D10;
 }
 ul,ol,li {
     list-style: none;
@@ -22,10 +22,26 @@ ul,ol,li {
 .menu__item {
 }
 .anchor-link {
+    color: #F4F5F7;
+    text-decoration: none;
 }
 .button-wrapper {
+    display: flex;
+    gap: 25px; 
 }
 .search {
+    background-color: transparent;
+    background-image: url(./pictures/search.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 20px;
+    height: 20px;
+    border: none;
 }
 .language {
+    background-color: transparent;
+    border: none;
+    color: #F4F5F7;
+
 }
